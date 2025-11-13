@@ -1,0 +1,161 @@
+/* Importante: Recomendo salvar este código em um arquivo separado chamado 'styles.css' */
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; /* Fonte genérica */
+}
+
+body {
+    background-color: #0d121c; /* Fundo escuro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container Principal com o Fundo Azul Brilhante */
+.welcome-container {
+    width: 100%;
+    max-width: 1400px; /* Adapte conforme a necessidade */
+    height: 100vh;
+    max-height: 800px; /* Altura de visualização da tela */
+    /* Substitua a URL abaixo pela imagem do fundo azul, ou use o gradiente */
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.308), rgba(0, 0, 0, 0.226)), /* Overlay escuro */
+        url('../assets/WhatsApp\ Image\ 2025-11-13\ at\ 10.09.47.jpeg'); /* URL de um fundo abstrato azul (simulando o brilho) */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Alinha o conteúdo à esquerda */
+}
+
+/* Caixa de Boas-Vindas (onde fica o texto e botões) */
+.welcome-box {
+    text-align: left; /* Alinhamento principal à esquerda */
+    color: white;
+    z-index: 10;
+    padding-left: 100px; /* Espaçamento interno */
+    padding-right: 450px; /* Espaço para o carro */
+    max-width: 800px;
+}
+
+/* Logo Ford */
+.ford-logo {
+    width: 120px;
+    margin-bottom: 30px;
+    flex-direction: row;
+    margin-left: 1rem;
+}
+
+.title {
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 5px;
+    line-height: 1.1;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+    color: #ccc;
+}
+
+/* Botão Principal (GO TO DASHBOARD) */
+.main-button {
+    background-color: #007bff; /* Azul primário */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    text-decoration: none; /* Remove o sublinhado do link */
+    display: inline-block; /* Para o padding funcionar corretamente */
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.main-button:hover {
+    background-color: #0056b3;
+}
+
+/* Links Adicionais (View Profile | Manage Vehicles) */
+.links {
+    margin-top: 5px;
+    font-size: 1em;
+    /* Alinhamento é herdado do .welcome-box (left) */
+}
+
+.links a {
+    color: white; /* Os links aqui são brancos */
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+    font-weight: bold;
+}
+
+.links a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.links span {
+    color: white;
+    opacity: 0.8;
+    margin: 0 10px;
+}
+
+/* Imagem do Carro (Reutilizado) */
+.car-image-container {
+    position: absolute;
+    right: 50px;
+    bottom: 50px;
+    z-index: 5;
+}
+
+.car-image {
+    max-height: 80vh; 
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+}
+
+/* Estrela/Decoração no canto inferior direito (Reutilizado) */
+.star-decoration {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 15px;
+    height: 15px;
+    background-color: #00CFFF; /* Azul brilhante (código do brilho) */
+    transform: rotate(45deg);
+    box-shadow: 0 0 10px #00CFFF, 0 0 20px #00CFFF, 0 0 30px #00CFFF;
+    z-index: 10;
+}
+
+/* Media Query para telas menores (Responsividade) */
+@media (max-width: 900px) {
+    .car-image-container {
+        display: none; /* Oculta o carro em telas pequenas */
+    }
+
+    .welcome-box {
+        padding: 50px 20px;
+        text-align: center; /* Centraliza o conteúdo em telas pequenas */
+    }
+
+    .welcome-container {
+        height: auto;
+        min-height: 100vh;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,196 @@
+/* Importante: Recomendo salvar este código em um arquivo separado chamado 'styles.css' */
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+    font-family: Arial, sans-serif; /* Fonte genérica */
+}
+
+body {
+    background-color: #0d121c; /* Fundo escuro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden; /* Evita barras de rolagem desnecessárias */
+}
+
+/* Container Principal com o Fundo Azul Brilhante */
+.login-container {
+    position: relative;
+    width: 100%;
+    max-width: 1300px; /* Adapte conforme a necessidade */
+    height: 100vh;
+    max-height: 800px; /* Altura de visualização da tela */
+    background: 
+        linear-gradient(rgba(1, 0, 0, 0.2), rgba(0, 0, 0, 0.192)), /* Overlay escuro */
+        url('../assets/WhatsApp\ Image\ 2025-11-13\ at\ 10.09.47.jpeg'); /* URL de um fundo abstrato azul (simulando o brilho) */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+    
+    
+
+/* Caixa de Login (onde fica o formulário e textos) */
+.login-box {
+    text-align: center;
+    color: white;
+    z-index: 10; /* Garante que fique acima do carro */
+    padding-right: 350px; /* Espaço para o carro */
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Logo Ford */
+.ford-logo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+    color: #ccc;
+}
+
+/* Grupos de Input */
+.input-group {
+    background-color: rgba(255, 255, 255, 0.1); /* Fundo sutil para o input */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.input-group i {
+    color: white;
+    padding: 15px;
+    font-size: 1.2em;
+}
+
+.input-group input {
+    background: transparent;
+    border: none;
+    padding: 15px 10px;
+    color: white;
+    width: 100%;
+    font-size: 1em;
+    outline: none;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Botão de Login */
+.login-button {
+    background-color: #007bff; /* Azul primário (pode ser ajustado para um tom mais Ford) */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin-top: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 350px;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+}
+
+.login-button:hover {
+    background-color: #0056b3;
+}
+
+.login-button i {
+    margin-right: 10px;
+}
+
+/* Links Adicionais */
+.links {
+    margin-top: 25px;
+    font-size: 0.95em;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.links a {
+    color: whitesmoke; /* Cor dos links */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.links a:hover {
+    color: #4da6ff;
+    text-decoration: underline;
+}
+
+.links span {
+    color: white;
+}
+
+/* Imagem do Carro */
+.car-image-container {
+    position: absolute;
+    right: 50px; /* Ajuste a posição horizontal */
+    bottom: 50px; /* Ajuste a posição vertical */
+    z-index: 5;
+}
+
+.car-image {
+    max-height: 80vh; /* Altura máxima em relação à viewport */
+    width: auto;
+    object-fit: contain;
+    /* Ajuste para simular o efeito de flutuação/brilho no original */
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+}
+
+/* Estrela/Decoração no canto inferior direito */
+.star-decoration {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 15px;
+    height: 15px;
+    background-color: #007bff; /* Cor azul brilhante */
+    transform: rotate(45deg);
+    /* Efeito de brilho */
+    box-shadow: 0 0 10px #007bff, 0 0 20px #007bff, 0 0 30px #007bff;
+    z-index: 10;
+}
+
+/* Media Query para telas menores (Responsividade) */
+@media (max-width: 900px) {
+    .car-image-container {
+        display: none; /* Oculta o carro em telas pequenas para priorizar o formulário */
+    }
+
+    .login-box {
+        padding-right: 0; 
+        max-width: 90%;
+    }
+    
+    .login-container {
+        height: auto;
+        min-height: 100vh;
+        padding: 50px 20px;
+    }
+}

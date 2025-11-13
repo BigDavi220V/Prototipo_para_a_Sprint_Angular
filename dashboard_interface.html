@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard FORD</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./CSS/dashboard_interface.css">
+</head>
+<body>
+    <div class="main-container">
+        <header class="top-bar">
+            <img src="./assets/LOGO - Ford-Motor-Company-Logo.png" alt="Ford Logo" class="ford-logo">
+            <a href="./login.html" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </a>
+        </header>
+
+        <div class="dashboard-window">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="control-dot red"></span>
+                    <span class="control-dot yellow"></span>
+                    <span class="control-dot green"></span>
+                </div>
+                <div class="window-title-bar">
+                    <span><i class="fas fa-lock"></i> localhost:2300/dashboard</span>
+                </div>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+            
+            <div class="dashboard-content">
+                <h2 class="dashboard-title">Dashboard FORD</h2>
+                
+                <div class="summary-cards">
+                    <div class="card">
+                        <span class="card-title">Total de Vendas</span>
+                        <span class="card-value">1500 <small>unid</small></span>
+                    </div>
+                    <div class="card">
+                        <span class="card-title">Conectados</span>
+                        <span class="card-value">600 <small>unid</small></span>
+                    </div>
+                    <div class="card update-card">
+                        <span class="card-title">Update Software</span>
+                        <span class="card-value">750 <small>unid</small></span>
+                    </div>
+                </div>
+                
+                <div class="vehicle-section">
+                    <div class="vehicle-controls">
+                        <label for="vehicle-select">Veículo</label>
+                        <div class="custom-select">
+                            <select id="vehicle-select">
+                                <option value="mustang">Mustang</option>
+                                <option value="ranger">Ranger</option>
+                                <option value="maverick">Maverick</option>
+                                <option value="territory">Territory</option>
+                                <option value="broncosport">Bronco Sport</option>
+                            </select>
+                            
+                        </div>
+                    </div>
+                    
+                    <div class="vehicle-display">
+                        <img src="./assets/ford mustang.avif" alt="Mustang Car" class="car-image" id="carImage">
+                    </div>
+                </div>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Código - Vin</th>
+                            <th>Odorímetro</th>
+                            <th>Nível de Combustível</th>
+                            <th>Status</th>
+                            <th>Lat.</th>
+                            <th>Long.</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="section-header-row">
+                            <td colspan="6">FORD/HCM/RANGER/999</td>
+                        </tr>
+                        <tr>
+                            <td>Odorímetro</td>
+                            <td>0000 Us</td>
+                            <td>4%</td>
+                            <td>3/6</td>
+                            <td>1.8888</td>
+                            <td>-1.0004</td>
+                        </tr>
+                        <tr>
+                            <td>Status</td>
+                            <td>4000 Hrs</td>
+                            <td>4%</td>
+                            <td>3/6</td>
+                            <td>OFF</td>
+                            <td>-1.0004</td>
+                        </tr>
+                        <tr class="section-header-row">
+                            <td colspan="6">MX/KM/RANG/E531H</td>
+                        </tr>
+                        <tr>
+                            <td>Odorímetro</td>
+                            <td>5000 Hrs</td>
+                            <td>8%</td>
+                            <td>0/1</td>
+                            <td>1.12022</td>
+                            <td>-1.3820</td>
+                        </tr>
+                        <tr>
+                            <td>Status</td>
+                            <td>A9D16 B3x</td>
+                            <td>8/T</td>
+                            <td>206</td>
+                            <td>-1.38204</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="star-decoration"></div>
+    </div>
+
+    <script src="./dashboard_interface.js"></script>
+</body>
+</html>
